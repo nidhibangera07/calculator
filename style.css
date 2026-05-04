@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+.calc{
+    background: rgba(255, 131, 85, 0.705);
+    padding:20px;
+    width:400px;
+    height:370px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.473);
+}
+#display{
+    font-family: 'Agency FB';
+    padding:10px;
+    background-color: #c7c6c6;
+    height:50px;
+    width:380px;
+    border-radius: 15px;
+    text-align: right;
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+.buttons{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+button {
+  height: 50px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.equal{
+    grid-column: 4;
+    grid-row: span 2;
+    height: 100%;
+}

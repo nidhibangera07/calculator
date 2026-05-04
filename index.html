@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Calculator</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+    <body>
+        <div class="calc">
+            <input type="text" id="display" disabled>
+
+            <div class="buttons">
+                <button onclick="clearDisplay()"><i class="fa-solid fa-c"></i></button>
+                <button onclick="appendValue('/')"><i class="fa-solid fa-divide"></i></button>
+                <button onclick="appendValue('*')"><i class="fa-solid fa-xmark"></i></button>
+                <button onclick="deleteLast()"><i class="fa-solid fa-delete-left"></i></button>
+
+                <button onclick="appendValue('7')">7</button>
+                <button onclick="appendValue('8')">8</button>
+                <button onclick="appendValue('9')">9</button>
+                <button onclick="appendValue('-')"><i class="fa-solid fa-minus"></i></button>
+
+                <button onclick="appendValue('4')">4</button>
+                <button onclick="appendValue('5')">5</button>
+                <button onclick="appendValue('6')">6</button>
+                <button onclick="appendValue('+')"><i class="fa-solid fa-plus"></i></button>
+
+                <button onclick="appendValue('1')">1</button>
+                <button onclick="appendValue('2')">2</button>
+                <button onclick="appendValue('3')">3</button>
+                <button onclick="calculate()" class="equal"><i class="fa-solid fa-equals"></i></button>
+
+                <button onclick="appendValue('.')">•</button>
+                <button onclick="appendValue('0')">0</button>
+                <button onclick="appendValue('%')"><i class="fa-solid fa-percent"></i></button>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
